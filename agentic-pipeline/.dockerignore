@@ -1,0 +1,14 @@
+.venv
+.git
+__pycache__
+*.pyc
+*.md
+.env
+.env.local
+.pytest_cache
+.coverage
+htmlcov
+volumes/
+*.log
+.vscode
+.idea

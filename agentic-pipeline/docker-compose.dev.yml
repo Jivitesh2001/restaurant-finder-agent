@@ -1,0 +1,32 @@
+# Dev overrides: volume mounts for hot reload, DEBUG logging
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  agent:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./agent:/app
+      - agent_logs:/app/logs
+    environment:
+      LOG_LEVEL: DEBUG
+      ENVIRONMENT: development
+
+  ui:
+    build:
+      context: ./ui
+      dockerfile: Dockerfile
+    volumes:
+      - ./ui:/app
+    environment:
+      AGENT_API_URL: http://agent:8080
+
+  browser:
+    build:
+      context: ./browser
+      dockerfile: Dockerfile
+    volumes:
+      - ./browser:/app
+    environment:
+      LOG_LEVEL: DEBUG

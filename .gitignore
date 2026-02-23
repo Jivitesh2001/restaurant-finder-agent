@@ -1,0 +1,52 @@
+# Claude Code
+.claude/
+
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Docker volumes
+volumes/
+postgres_data/
+qdrant_data/
+vllm_cache/
+ollama_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+agent_logs/
+
+# Test / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Chainlit
+.chainlit/translations/
+.files/
+
+# Screenshots / temp test files
+*.png
+*.jpeg
+agentic-pipeline/scripts/test_*.json

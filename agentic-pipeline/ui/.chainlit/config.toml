@@ -1,0 +1,14 @@
+[project]
+enable_telemetry = false
+
+[features]
+prompt_playground = false
+
+[UI]
+name = "Restaurant Finder"
+description = "AI-powered restaurant discovery assistant"
+default_collapse_content = true
+hide_cot = false
+
+[meta]
+generated_by = "1.3.0"

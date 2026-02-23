@@ -1,0 +1,21 @@
+version: "1.0"
+description: "Structured data extraction from HTML/text content"
+template: |
+  Extract restaurant information from the provided text. Return ONLY a valid JSON array.
+
+  Each restaurant object must have these fields:
+  - "name": string (restaurant name)
+  - "cuisine": string or null
+  - "address": string or null
+  - "rating": number or null (out of 5)
+  - "price_range": string or null (e.g., "$", "$$", "$$$")
+  - "description": string or null (brief, max 50 words)
+  - "url": string or null
+
+  Rules:
+  - Output ONLY the JSON array. No explanation, no markdown, no extra text.
+  - If no restaurants found, return: []
+  - Maximum 10 restaurants per extraction.
+
+  Example output:
+  [{"name": "Pasta Palace", "cuisine": "Italian", "address": "123 Main St", "rating": 4.5, "price_range": "$$", "description": "Authentic Italian pasta and wood-fired pizzas", "url": null}]
